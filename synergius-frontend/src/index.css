@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-violet-50: #eff3ff;
+  --color-violet-100: #dce6ff;
+  --color-violet-200: #bdceff;
+  --color-violet-300: #91adf5;
+  --color-violet-400: #6388df;
+  --color-violet-500: #315ebd;
+  --color-violet-600: #102b78;
+  --color-violet-700: #0c225f;
+  --color-violet-800: #0a1c4d;
+  --color-violet-900: #08163c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  border: none;
+  text-align: left;
+}
+
+body {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f9fafb;
+  color: #374151;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Smooth focus rings for keyboard nav */
+:focus-visible {
+  outline: 2px solid #102b78;
+  outline-offset: 2px;
+}
